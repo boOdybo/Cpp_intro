@@ -1,0 +1,2074 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="دورة شاملة لتعلم أساسيات لغة C++ من الصفر باللغة العربية - موقع تعليمي تفاعلي احترافي">
+  <title>تعلّم أساسيات C++ | دورة تفاعلية شاملة</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== Progress Bar ===== -->
+<div id="progress-bar"></div>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="header-right">
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <div class="logo">
+      <div class="logo-icon">C++</div>
+      <span>تعلّم C++</span>
+    </div>
+  </div>
+  <div class="header-left">
+    <div class="header-search">
+      <input type="text" id="search-input" placeholder="ابحث في الدورة...">
+      <span class="search-icon">🔍</span>
+    </div>
+    <button class="theme-toggle" id="theme-toggle" title="تغيير المظهر">
+      <span class="theme-icon">☀️</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== Search Results ===== -->
+<div id="search-results" class="search-results"></div>
+
+<!-- ===== Sidebar ===== -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-progress">
+    <div class="sidebar-progress-label">
+      <span>تقدم الدورة</span>
+      <span id="progress-percent">0%</span>
+    </div>
+    <div class="sidebar-progress-bar">
+      <div class="sidebar-progress-fill"></div>
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-title">البداية</div>
+    <div class="sidebar-link active" data-chapter="intro">
+      <span class="link-icon">🚀</span> المقدمة
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-title">الفصول</div>
+    <div class="sidebar-link" data-chapter="ch1">
+      <span class="link-icon">📝</span> الفصل 1: برنامجك الأول
+    </div>
+    <div class="sidebar-link" data-chapter="ch2">
+      <span class="link-icon">📤</span> الفصل 2: الإخراج cout
+    </div>
+    <div class="sidebar-link" data-chapter="ch3">
+      <span class="link-icon">📥</span> الفصل 3: الإدخال cin
+    </div>
+    <div class="sidebar-link" data-chapter="ch4">
+      <span class="link-icon">📦</span> الفصل 4: المتغيرات
+    </div>
+    <div class="sidebar-link" data-chapter="ch5">
+      <span class="link-icon">🔢</span> الفصل 5: أنواع البيانات
+    </div>
+    <div class="sidebar-link" data-chapter="ch6">
+      <span class="link-icon">➕</span> الفصل 6: المعاملات
+    </div>
+    <div class="sidebar-link" data-chapter="ch7">
+      <span class="link-icon">🔀</span> الفصل 7: اتخاذ القرارات
+    </div>
+    <div class="sidebar-link" data-chapter="ch8">
+      <span class="link-icon">🛠️</span> الفصل 8: مشاريع صغيرة
+    </div>
+    <div class="sidebar-link" data-chapter="ch9">
+      <span class="link-icon">🧠</span> الفصل 9: التفكير البرمجي
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-title">التطبيق</div>
+    <div class="sidebar-link" data-chapter="ch10">
+      <span class="link-icon">💪</span> الفصل 10: تمارين عملية
+    </div>
+    <div class="sidebar-link" data-chapter="ch11">
+      <span class="link-icon">❓</span> الفصل 11: اختبارات
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-title">المراجع</div>
+    <div class="sidebar-link" data-chapter="ch12">
+      <span class="link-icon">📋</span> الفصل 12: ورقة مرجعية
+    </div>
+    <div class="sidebar-link" data-chapter="ch13">
+      <span class="link-icon">🗺️</span> الفصل 13: المراجعة النهائية
+    </div>
+    <div class="sidebar-link" data-chapter="glossary">
+      <span class="link-icon">📖</span> مسرد المصطلحات
+    </div>
+  </div>
+</aside>
+
+<!-- ===== Main Content ===== -->
+<main class="main-content">
+<div class="content-wrapper">
+
+<!-- ============================================================ -->
+<!--                        المقدمة                                -->
+<!-- ============================================================ -->
+<section class="chapter active" id="intro">
+  <div class="hero">
+    <div class="chapter-number">مرحباً بك</div>
+    <h1 class="hero-title">تعلّم أساسيات C++ من الصفر</h1>
+    <p class="hero-desc">دورة تفاعلية شاملة مصممة للمبتدئين تماماً. لا تحتاج أي خبرة سابقة في البرمجة. كل ما تحتاجه هو الفضول والرغبة في التعلم!</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-number">13</div><div class="hero-stat-label">فصل تعليمي</div></div>
+      <div class="hero-stat"><div class="hero-stat-number">18</div><div class="hero-stat-label">مشروع تطبيقي</div></div>
+      <div class="hero-stat"><div class="hero-stat-number">45+</div><div class="hero-stat-label">تمرين عملي</div></div>
+      <div class="hero-stat"><div class="hero-stat-number">∞</div><div class="hero-stat-label">متعة التعلم</div></div>
+    </div>
+  </div>
+
+  <h2>ما هي البرمجة؟</h2>
+  <p>تخيل أنك تريد أن تطلب من صديقك أن يصنع لك كوباً من الشاي. ستقول له: "اغلِ الماء، ضع كيس الشاي في الكوب، اسكب الماء الساخن، أضف السكر، قلّب." هذه التعليمات المتسلسلة هي بالضبط ما تعنيه البرمجة!</p>
+  <p><strong>البرمجة</strong> هي عملية كتابة مجموعة من التعليمات والأوامر بلغة يفهمها الحاسوب، لتوجيهه لتنفيذ مهمة معينة. الحاسوب لا يفكر بنفسه — إنه ينفذ ما تخبره به بالضبط، خطوة بخطوة.</p>
+
+  <div class="alert alert-info">
+    <span class="alert-icon">💡</span>
+    <div class="alert-content">
+      <strong>معلومة مهمة</strong>
+      البرمجة ليست مجرد كتابة أكواد! إنها طريقة تفكير منهجية لحل المشكلات. عندما تتعلم البرمجة، أنت تتعلم كيف تفكر بطريقة منطقية ومنظمة.
+    </div>
+  </div>
+
+  <h2>ما هي لغة البرمجة؟</h2>
+  <p>لغة البرمجة هي وسيلة تواصل بينك وبين الحاسوب. تماماً كما نستخدم اللغة العربية أو الإنجليزية للتواصل مع البشر، نستخدم لغات البرمجة للتواصل مع الحاسوب.</p>
+  <p>الحاسوب في الحقيقة لا يفهم إلا لغة واحدة: <strong>لغة الآلة (Machine Language)</strong> — وهي سلسلة من الأصفار والواحدات (0 و 1). لكن كتابة البرامج بالأصفار والواحدات أمر صعب جداً على البشر، ولهذا اخترعنا لغات برمجة "عالية المستوى" مثل C++ تكون أقرب للغة البشر، ثم نستخدم برنامجاً خاصاً يسمى <strong>المترجم (Compiler)</strong> لتحويل هذه اللغة إلى لغة الآلة.</p>
+
+  <h2>لماذا يحتاج الحاسوب للبرمجة؟</h2>
+  <p>الحاسوب آلة ذكية في تنفيذ الأوامر لكنه لا يملك عقلاً بشرياً. لا يستطيع اتخاذ قرارات بمفرده. يحتاج من يخبره بالضبط ماذا يفعل في كل حالة. البرمجة هي الطريقة الوحيدة لإعطاء الحاسوب هذه التعليمات.</p>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background: var(--info-bg); color: var(--info);">🤔</div>
+      <span class="card-title">تشبيه بسيط</span>
+    </div>
+    <p>تخيل الحاسوب كطاهٍ ماهر جداً في الطبخ، لكنه لا يعرف أي وصفة! أنت (المبرمج) تكتب له الوصفة (البرنامج)، وهو ينفذها بدقة متناهية وسرعة فائقة. إذا كتبت الوصفة بشكل خاطئ، ستحصل على طبق غير المطلوب!</p>
+  </div>
+
+  <h2>لماذا C++؟</h2>
+  <p>من بين مئات لغات البرمجة، لماذا نختار C++؟ إليك الأسباب:</p>
+  <ul>
+    <li><strong>السرعة الفائقة:</strong> C++ من أسرع لغات البرمجة في العالم. البرامج المكتوبة بها تعمل بسرعة قريبة جداً من لغة الآلة مباشرة.</li>
+    <li><strong>التحكم الكامل:</strong> تمنحك تحكماً كاملاً في موارد الحاسوب مثل الذاكرة والمعالج.</li>
+    <li><strong>الانتشار الواسع:</strong> تُستخدم في تطوير أنظمة التشغيل، الألعاب، تطبيقات سطح المكتب، الأنظمة المدمجة، والذكاء الاصطناعي.</li>
+    <li><strong>أساس قوي:</strong> تعلم C++ يجعل تعلم أي لغة أخرى أسهل بكثير لأنها تعلمك الأساسيات بعمق.</li>
+    <li><strong>سوق العمل:</strong> مطلوبة بشدة في الشركات الكبرى مثل Google, Microsoft, Apple, والشركات المتخصصة في الألعاب.</li>
+  </ul>
+
+  <h2>أين تُستخدم C++؟</h2>
+  <div class="cheat-grid">
+    <div class="cheat-card">
+      <div class="cheat-card-title">🎮 الألعاب</div>
+      <p>محركات الألعاب مثل Unreal Engine مكتوبة بالكامل بـ C++. ألعاب مثل Fortnite و PUBG تعتمد عليها.</p>
+    </div>
+    <div class="cheat-card">
+      <div class="cheat-card-title">💻 أنظمة التشغيل</div>
+      <p>Windows, Linux, macOS كلها تعتمد على C/C++ في أجزاء كبيرة من أنظمتها.</p>
+    </div>
+    <div class="cheat-card">
+      <div class="cheat-card-title">🌐 متصفحات الويب</div>
+      <p>Chrome, Firefox, Edge كلها مكتوبة بـ C++ لأنها تحتاج سرعة عالية جداً.</p>
+    </div>
+    <div class="cheat-card">
+      <div class="cheat-card-title">🤖 الذكاء الاصطناعي</div>
+      <p>المكتبات الأساسية مثل TensorFlow تستخدم C++ في نواتها لتحقيق الأداء العالي.</p>
+    </div>
+    <div class="cheat-card">
+      <div class="cheat-card-title">🏦 الأنظمة المالية</div>
+      <p>أنظمة البنوك وبورصات الأسهم تستخدم C++ لأنها تحتاج سرعة في معالجة المعاملات.</p>
+    </div>
+    <div class="cheat-card">
+      <div class="cheat-card-title">🚗 السيارات والروبوتات</div>
+      <p>أنظمة التحكم في السيارات ذاتية القيادة والروبوتات الصناعية.</p>
+    </div>
+  </div>
+
+  <h2>المصطلحات الأساسية</h2>
+
+  <div class="line-explain">
+    <div class="line-explain-item">
+      <span class="line-explain-code">Source Code</span>
+      <span class="line-explain-text"><strong>الكود المصدري:</strong> هو البرنامج الذي تكتبه أنت بلغة C++. يُحفظ في ملف بامتداد <code>.cpp</code></span>
+    </div>
+    <div class="line-explain-item">
+      <span class="line-explain-code">Compiler</span>
+      <span class="line-explain-text"><strong>المترجم:</strong> برنامج خاص يأخذ الكود المصدري الذي كتبته ويحوّله إلى لغة الآلة (أصفار وواحدات). مثل مترجم بين لغتين بشريتين.</span>
+    </div>
+    <div class="line-explain-item">
+      <span class="line-explain-code">Machine Code</span>
+      <span class="line-explain-text"><strong>كود الآلة:</strong> اللغة الوحيدة التي يفهمها المعالج (CPU). تتكون من أصفار وواحدات فقط.</span>
+    </div>
+    <div class="line-explain-item">
+      <span class="line-explain-code">IDE</span>
+      <span class="line-explain-text"><strong>بيئة التطوير المتكاملة:</strong> برنامج شامل يوفر لك محرر نصوص، مترجم، مصحح أخطاء، وأدوات أخرى في مكان واحد. مثل VS Code.</span>
+    </div>
+    <div class="line-explain-item">
+      <span class="line-explain-code">Executable</span>
+      <span class="line-explain-text"><strong>الملف التنفيذي:</strong> الملف النهائي الذي ينتجه المترجم ويمكن تشغيله مباشرة. في ويندوز يكون بامتداد <code>.exe</code></span>
+    </div>
+  </div>
+
+  <h2>العلاقة بين C و C++</h2>
+  <p>لغة <strong>C</strong> أُنشئت عام 1972 بواسطة Dennis Ritchie. وهي لغة قوية جداً لكنها إجرائية (Procedural) فقط. في عام 1979، قام <strong>Bjarne Stroustrup</strong> بتطوير C++ كامتداد للغة C لإضافة دعم البرمجة الكائنية (OOP). اسم C++ يعني حرفياً "C + 1" — أي النسخة المحسّنة من C! الرمز <code>++</code> هو معامل الزيادة في لغة C الذي يعني "أضف واحد".</p>
+
+  <!-- Quiz -->
+  <div class="quiz-container" data-correct="b">
+    <div class="quiz-header">
+      <span class="quiz-badge">اختبر فهمك</span>
+    </div>
+    <div class="quiz-question">ما هو المترجم (Compiler)؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a">
+        <span class="quiz-option-marker">أ</span>
+        <span>برنامج لكتابة الأكواد</span>
+      </div>
+      <div class="quiz-option" data-value="b">
+        <span class="quiz-option-marker">ب</span>
+        <span>برنامج يحوّل الكود المصدري إلى لغة الآلة</span>
+      </div>
+      <div class="quiz-option" data-value="c">
+        <span class="quiz-option-marker">ج</span>
+        <span>جزء من نظام التشغيل</span>
+      </div>
+      <div class="quiz-option" data-value="d">
+        <span class="quiz-option-marker">د</span>
+        <span>متصفح إنترنت</span>
+      </div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <div></div>
+    <button class="chapter-nav-btn" data-chapter="ch1">
+      <div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 1: برنامجك الأول</div></div>
+    </button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 1: برنامجك الأول                       -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch1">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الأول</div>
+    <h1 class="chapter-title">برنامجك الأول في C++</h1>
+    <p class="chapter-subtitle">سنكتب معاً أول برنامج حقيقي ونفهم كل سطر فيه بالتفصيل</p>
+    <div class="chapter-meta">
+      <span>📖 وقت القراءة: 15 دقيقة</span>
+      <span>📝 يتضمن تمارين</span>
+    </div>
+  </div>
+
+  <h2>أول برنامج C++</h2>
+  <p>لنبدأ رحلتنا بكتابة أبسط برنامج ممكن في C++. هذا البرنامج سيطبع عبارة "مرحباً بالعالم!" على الشاشة:</p>
+
+  <div class="code-block">
+    <div class="code-header">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <span class="code-lang">C++</span>
+      <button class="code-copy">📋 نسخ</button>
+    </div>
+    <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello World!" &lt;&lt; endl;
+    return 0;
+}
+    </div>
+  </div>
+
+  <h2>شرح كل سطر بالتفصيل</h2>
+
+  <h3>السطر الأول: <code>#include &lt;iostream&gt;</code></h3>
+  <p>هذا السطر يخبر المترجم أن يضمّن (يُدخل) مكتبة <code>iostream</code> في برنامجنا. كلمة <code>iostream</code> هي اختصار لـ <strong>Input/Output Stream</strong> (تدفق الإدخال والإخراج).</p>
+  <p>بدون هذه المكتبة، لن نستطيع استخدام <code>cout</code> للطباعة على الشاشة أو <code>cin</code> للقراءة من المستخدم.</p>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background: var(--info-bg); color: var(--info);">🤔</div>
+      <span class="card-title">تشبيه</span>
+    </div>
+    <p>تخيل أنك في المطبخ وتريد أن تصنع كعكة. قبل أن تبدأ، تحتاج أن تُحضر الأدوات (المضرب، القالب، الفرن). <code>#include</code> هو بمثابة إحضار هذه الأدوات. أنت تقول للمترجم: "أحتاج أدوات الإدخال والإخراج!"</p>
+  </div>
+
+  <h3>السطر الثاني: <code>using namespace std;</code></h3>
+  <p>هذا السطر يخبر المترجم أننا نريد استخدام "فضاء الأسماء" (namespace) القياسي <code>std</code>. بدون هذا السطر، سنحتاج كتابة <code>std::cout</code> بدلاً من <code>cout</code> فقط في كل مرة.</p>
+
+  <div class="alert alert-tip">
+    <span class="alert-icon">💡</span>
+    <div class="alert-content">
+      <strong>نصيحة</strong>
+      فضاء الأسماء <code>std</code> يشبه "اسم العائلة". بدلاً من أن تقول "أحمد من عائلة محمد" في كل مرة، تقول "سأتحدث عن عائلة محمد" مرة واحدة في البداية، ثم تذكر "أحمد" فقط.
+    </div>
+  </div>
+
+  <h3>السطر الثالث: <code>int main()</code></h3>
+  <p>هذه هي <strong>الدالة الرئيسية (Main Function)</strong>. كل برنامج C++ يجب أن يحتوي على هذه الدالة. عندما تشغّل البرنامج، الحاسوب يبدأ التنفيذ من هنا تحديداً.</p>
+  <ul>
+    <li><code>int</code>: تعني أن الدالة ستعيد (ترجع) رقماً صحيحاً عند الانتهاء</li>
+    <li><code>main</code>: اسم الدالة الرئيسية (اسم ثابت لا يمكن تغييره)</li>
+    <li><code>()</code>: أقواس الدالة (فارغة هنا لأنها لا تستقبل أي بيانات)</li>
+  </ul>
+
+  <h3>الأقواس المعقوفة: <code>{ }</code></h3>
+  <p>كل ما بين القوس المعقوف الأول <code>{</code> والأخير <code>}</code> هو <strong>جسم الدالة</strong> — أي الأوامر التي سينفذها البرنامج.</p>
+
+  <h3>أمر الطباعة: <code>cout &lt;&lt; "Hello World!" &lt;&lt; endl;</code></h3>
+  <ul>
+    <li><code>cout</code>: كائن الإخراج القياسي — يُستخدم لطباعة النصوص والأرقام على الشاشة</li>
+    <li><code>&lt;&lt;</code>: معامل الإدراج (Insertion Operator) — يعني "أرسل ما بعدي إلى الشاشة"</li>
+    <li><code>"Hello World!"</code>: النص المراد طباعته (محاط بعلامتي تنصيص)</li>
+    <li><code>endl</code>: سطر جديد (End Line) — ينتقل للسطر التالي بعد الطباعة</li>
+    <li><code>;</code>: الفاصلة المنقوطة — تُنهي كل جملة في C++ (مثل النقطة في الجمل العربية)</li>
+  </ul>
+
+  <h3>السطر الأخير: <code>return 0;</code></h3>
+  <p>يخبر نظام التشغيل أن البرنامج انتهى بنجاح. الرقم <code>0</code> يعني "لا توجد أخطاء". إذا كان هناك خطأ، نُرجع رقماً آخر.</p>
+
+  <h2>عملية الترجمة (Compilation Process)</h2>
+  <p>عندما تكتب برنامج C++ وتريد تشغيله، يمر بعدة مراحل:</p>
+
+  <div class="compile-animation">
+    <div class="compile-step">
+      <div class="compile-step-icon" style="background: var(--info-bg); color: var(--info);">📝</div>
+      <div class="compile-step-label">الكود المصدري<br><small>.cpp</small></div>
+    </div>
+    <div class="compile-arrow">→</div>
+    <div class="compile-step">
+      <div class="compile-step-icon" style="background: var(--warning-bg); color: var(--warning);">🔄</div>
+      <div class="compile-step-label">المعالج المسبق<br><small>Preprocessor</small></div>
+    </div>
+    <div class="compile-arrow">→</div>
+    <div class="compile-step">
+      <div class="compile-step-icon" style="background: rgba(139,92,246,0.1); color: var(--secondary);">⚙️</div>
+      <div class="compile-step-label">المترجم<br><small>Compiler</small></div>
+    </div>
+    <div class="compile-arrow">→</div>
+    <div class="compile-step">
+      <div class="compile-step-icon" style="background: var(--success-bg); color: var(--success);">🔗</div>
+      <div class="compile-step-label">الرابط<br><small>Linker</small></div>
+    </div>
+    <div class="compile-arrow">→</div>
+    <div class="compile-step">
+      <div class="compile-step-icon" style="background: var(--primary-glow); color: var(--primary);">🚀</div>
+      <div class="compile-step-label">الملف التنفيذي<br><small>.exe</small></div>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-title">1. المعالج المسبق (Preprocessor)</div>
+        <div class="timeline-desc">يعالج التعليمات التي تبدأ بـ <code>#</code> مثل <code>#include</code>. يقوم بنسخ محتوى المكتبات المطلوبة وإدراجها في الكود.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-title">2. المترجم (Compiler)</div>
+        <div class="timeline-desc">يحوّل الكود إلى لغة التجميع (Assembly)، ثم إلى كود الآلة (Object Code). يتحقق من الأخطاء النحوية والمنطقية.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-title">3. الرابط (Linker)</div>
+        <div class="timeline-desc">يربط كود الآلة الخاص ببرنامجك مع أكواد المكتبات المستخدمة لإنشاء ملف تنفيذي واحد متكامل.</div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-title">4. التنفيذ (Execution)</div>
+        <div class="timeline-desc">نظام التشغيل يحمّل الملف التنفيذي إلى الذاكرة ويبدأ بتنفيذ التعليمات واحدة تلو الأخرى.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="alert alert-warning">
+    <span class="alert-icon">⚠️</span>
+    <div class="alert-content">
+      <strong>أخطاء شائعة للمبتدئين</strong>
+      <ul style="margin-top:8px;">
+        <li>نسيان الفاصلة المنقوطة <code>;</code> في نهاية السطر</li>
+        <li>كتابة <code>Main</code> بدلاً من <code>main</code> (C++ حساسة لحالة الحروف!)</li>
+        <li>نسيان <code>#include &lt;iostream&gt;</code></li>
+        <li>استخدام أقواس خاطئة <code>( )</code> بدلاً من <code>{ }</code></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Quiz -->
+  <div class="quiz-container" data-correct="c">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">ما هو دور <code>return 0;</code> في دالة main؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>يطبع الرقم 0 على الشاشة</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>يعيد تشغيل البرنامج</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>يخبر نظام التشغيل أن البرنامج انتهى بنجاح</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>يمسح الشاشة</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="intro">
+      <div><div class="nav-direction">→ السابق</div><div class="nav-title">المقدمة</div></div>
+    </button>
+    <button class="chapter-nav-btn" data-chapter="ch2">
+      <div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 2: الإخراج cout</div></div>
+    </button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 2: الإخراج cout                       -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch2">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الثاني</div>
+    <h1 class="chapter-title">الإخراج (cout)</h1>
+    <p class="chapter-subtitle">تعلم كيف تعرض النصوص والأرقام والنتائج على الشاشة</p>
+    <div class="chapter-meta">
+      <span>📖 وقت القراءة: 20 دقيقة</span>
+    </div>
+  </div>
+
+  <h2>ما هو cout؟</h2>
+  <p><code>cout</code> (اختصار Character Output) هو كائن الإخراج القياسي في C++. يُستخدم لإرسال البيانات إلى "تدفق الإخراج" (Output Stream) الذي يكون عادةً شاشة الحاسوب (نافذة الـ Terminal/Console).</p>
+  <p>تخيل <code>cout</code> كأنبوب يربط برنامجك بالشاشة. أنت "تدفع" البيانات في هذا الأنبوب باستخدام معامل الإدراج <code>&lt;&lt;</code>، وتظهر البيانات على الشاشة.</p>
+
+  <h2>طباعة النصوص</h2>
+  <div class="code-block">
+    <div class="code-header">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <span class="code-lang">C++</span>
+      <button class="code-copy">📋 نسخ</button>
+    </div>
+    <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "مرحباً بالعالم!";
+    cout &lt;&lt; "أنا أتعلم C++";
+    return 0;
+}
+    </div>
+  </div>
+
+  <div class="console-sim">
+    <div class="console-header"><span class="console-icon">●</span> المخرجات</div>
+    <div class="console-body">
+      <div class="output-line">مرحباً بالعالم!أنا أتعلم C++</div>
+    </div>
+  </div>
+
+  <div class="alert alert-warning">
+    <span class="alert-icon">⚠️</span>
+    <div class="alert-content">
+      <strong>لاحظ!</strong>
+      النصان ظهرا في سطر واحد بدون مسافة بينهما! لأننا لم نستخدم <code>endl</code> أو <code>\n</code> للانتقال إلى سطر جديد.
+    </div>
+  </div>
+
+  <h2>الانتقال لسطر جديد: endl مقابل \n</h2>
+
+  <h3>استخدام <code>endl</code></h3>
+  <div class="code-block">
+    <div class="code-header">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <span class="code-lang">C++</span>
+      <button class="code-copy">📋 نسخ</button>
+    </div>
+    <div class="code-body">
+cout &lt;&lt; "السطر الأول" &lt;&lt; endl;
+cout &lt;&lt; "السطر الثاني" &lt;&lt; endl;
+    </div>
+  </div>
+
+  <h3>استخدام <code>\n</code></h3>
+  <div class="code-block">
+    <div class="code-header">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <span class="code-lang">C++</span>
+      <button class="code-copy">📋 نسخ</button>
+    </div>
+    <div class="code-body">
+cout &lt;&lt; "السطر الأول\n";
+cout &lt;&lt; "السطر الثاني\n";
+    </div>
+  </div>
+
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>الميزة</th><th><code>endl</code></th><th><code>\n</code></th></tr></thead>
+      <tbody>
+        <tr><td>الوظيفة</td><td>سطر جديد + تفريغ المخزن المؤقت</td><td>سطر جديد فقط</td></tr>
+        <tr><td>السرعة</td><td>أبطأ قليلاً</td><td>أسرع</td></tr>
+        <tr><td>الاستخدام</td><td>عندما تريد ضمان ظهور النص فوراً</td><td>في معظم الحالات العادية</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>طباعة الأرقام</h2>
+  <div class="code-block">
+    <div class="code-header">
+      <div class="code-dots"><span></span><span></span><span></span></div>
+      <span class="code-lang">C++</span>
+      <button class="code-copy">📋 نسخ</button>
+    </div>
+    <div class="code-body">
+cout &lt;&lt; 42 &lt;&lt; endl;           // رقم صحيح
+cout &lt;&lt; 3.14 &lt;&lt; endl;         // رقم عشري
+cout &lt;&lt; 10 + 5 &lt;&lt; endl;       // نتيجة عملية حسابية: 15
+cout &lt;&lt; "العمر: " &lt;&lt; 25 &lt;&lt; endl; // دمج نص ورقم
+    </div>
+  </div>
+
+  <h2>الأحرف الخاصة (Escape Sequences)</h2>
+  <p>أحياناً تحتاج لطباعة أحرف خاصة لا يمكن كتابتها مباشرة. نستخدم الشرطة المائلة العكسية <code>\</code> متبوعة بحرف خاص:</p>
+
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>الرمز</th><th>الوظيفة</th><th>مثال</th></tr></thead>
+      <tbody>
+        <tr><td><code>\n</code></td><td>سطر جديد (New Line)</td><td><code>"سطر1\nسطر2"</code></td></tr>
+        <tr><td><code>\t</code></td><td>مسافة Tab</td><td><code>"اسم\tعمر"</code></td></tr>
+        <tr><td><code>\\</code></td><td>طباعة الشرطة المائلة \</td><td><code>"C:\\Users"</code></td></tr>
+        <tr><td><code>\"</code></td><td>طباعة علامة التنصيص "</td><td><code>"قال: \"مرحبا\""</code></td></tr>
+        <tr><td><code>\'</code></td><td>طباعة علامة الاقتباس المفردة '</td><td><code>'\'</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>تمارين تطبيقية</h2>
+  <div class="exercise-box">
+    <div class="exercise-header">
+      <span>💪 تمرين 1</span>
+      <div class="exercise-difficulty"><span class="star">⭐</span><span class="star empty">⭐</span><span class="star empty">⭐</span></div>
+    </div>
+    <p>اكتب برنامجاً يطبع اسمك وعمرك وبلدك، كل واحد في سطر منفصل.</p>
+    <div class="solution-toggle">
+      <button>👁️ عرض الحل</button>
+      <div class="solution-content">
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "الاسم: أحمد" &lt;&lt; endl;
+    cout &lt;&lt; "العمر: 20" &lt;&lt; endl;
+    cout &lt;&lt; "البلد: مصر" &lt;&lt; endl;
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header">
+      <span>💪 تمرين 2</span>
+      <div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span><span class="star empty">⭐</span></div>
+    </div>
+    <p>اكتب برنامجاً يطبع المثلث التالي باستخدام رموز النجمة:</p>
+    <div class="console-sim">
+      <div class="console-header"><span class="console-icon">●</span> المخرجات المتوقعة</div>
+      <div class="console-body"><div class="output-line">*</div><div class="output-line">**</div><div class="output-line">***</div><div class="output-line">****</div><div class="output-line">*****</div></div>
+    </div>
+    <div class="solution-toggle">
+      <button>👁️ عرض الحل</button>
+      <div class="solution-content">
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "*" &lt;&lt; endl;
+    cout &lt;&lt; "**" &lt;&lt; endl;
+    cout &lt;&lt; "***" &lt;&lt; endl;
+    cout &lt;&lt; "****" &lt;&lt; endl;
+    cout &lt;&lt; "*****" &lt;&lt; endl;
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz-container" data-correct="b">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">ما هو ناتج الكود التالي؟ <code>cout &lt;&lt; "A\tB\nC";</code></div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>A\tB\nC</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>A    B (ثم سطر جديد) C</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>ABC</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>خطأ في الكود</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch1"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 1: برنامجك الأول</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch3"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 3: الإدخال cin</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 3: الإدخال cin                        -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch3">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الثالث</div>
+    <h1 class="chapter-title">الإدخال (cin)</h1>
+    <p class="chapter-subtitle">تعلم كيف تجعل برنامجك يتفاعل مع المستخدم ويستقبل منه البيانات</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 18 دقيقة</span></div>
+  </div>
+
+  <h2>ما هو cin؟</h2>
+  <p><code>cin</code> (اختصار Character Input) هو كائن الإدخال القياسي في C++. يُستخدم لقراءة البيانات التي يكتبها المستخدم من لوحة المفاتيح.</p>
+  <p>إذا كان <code>cout</code> يرسل البيانات من البرنامج إلى الشاشة، فإن <code>cin</code> يأخذ البيانات من المستخدم ويرسلها إلى البرنامج.</p>
+
+  <h2>معامل الاستخراج &gt;&gt;</h2>
+  <p>نستخدم معامل الاستخراج <code>&gt;&gt;</code> مع <code>cin</code>. لاحظ أن اتجاهه عكس <code>&lt;&lt;</code> المستخدم مع <code>cout</code>:</p>
+  <ul>
+    <li><code>cout &lt;&lt;</code> : "أخرج بيانات" — الأسهم تتجه من البرنامج إلى الشاشة</li>
+    <li><code>cin &gt;&gt;</code> : "أدخل بيانات" — الأسهم تتجه من المستخدم إلى البرنامج</li>
+  </ul>
+
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int age;
+    cout &lt;&lt; "أدخل عمرك: ";
+    cin &gt;&gt; age;
+    cout &lt;&lt; "عمرك هو: " &lt;&lt; age &lt;&lt; " سنة" &lt;&lt; endl;
+    return 0;
+}
+    </div>
+  </div>
+
+  <h2>قراءة النصوص: <code>cin</code> مقابل <code>getline</code></h2>
+  <p><code>cin &gt;&gt;</code> يقرأ كلمة واحدة فقط (يتوقف عند أول مسافة). أما <code>getline(cin, variable)</code> فيقرأ السطر بالكامل بما فيه المسافات.</p>
+
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string fullName;
+    cout &lt;&lt; "أدخل اسمك الكامل: ";
+    getline(cin, fullName);
+    cout &lt;&lt; "مرحباً يا " &lt;&lt; fullName &lt;&lt; "!" &lt;&lt; endl;
+    return 0;
+}
+    </div>
+  </div>
+
+  <div class="alert alert-error">
+    <span class="alert-icon">🚫</span>
+    <div class="alert-content">
+      <strong>خطأ شائع جداً!</strong>
+      إذا استخدمت <code>cin &gt;&gt;</code> ثم <code>getline</code> مباشرة، ستجد أن <code>getline</code> يقرأ سطراً فارغاً! السبب: <code>cin &gt;&gt;</code> يترك حرف "Enter" في المخزن المؤقت. الحل: أضف <code>cin.ignore();</code> بينهما.
+    </div>
+  </div>
+
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int age;
+string name;
+cout &lt;&lt; "أدخل عمرك: ";
+cin &gt;&gt; age;
+cin.ignore();  // تجاهل حرف Enter المتبقي
+cout &lt;&lt; "أدخل اسمك الكامل: ";
+getline(cin, name);
+    </div>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>💪 تمرين</span></div>
+    <p>اكتب برنامجاً يطلب من المستخدم إدخال اسمه وعمره، ثم يطبع رسالة ترحيب مع حساب سنة ميلاده التقريبية.</p>
+    <div class="solution-toggle">
+      <button>👁️ عرض الحل</button>
+      <div class="solution-content">
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string name;
+    int age;
+
+    cout &lt;&lt; "أدخل اسمك: ";
+    getline(cin, name);
+    cout &lt;&lt; "أدخل عمرك: ";
+    cin &gt;&gt; age;
+
+    int birthYear = 2025 - age;
+    cout &lt;&lt; "مرحباً " &lt;&lt; name &lt;&lt; "!" &lt;&lt; endl;
+    cout &lt;&lt; "سنة ميلادك التقريبية: " &lt;&lt; birthYear &lt;&lt; endl;
+
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch2"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 2: الإخراج cout</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch4"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 4: المتغيرات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 4: المتغيرات                          -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch4">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الرابع</div>
+    <h1 class="chapter-title">المتغيرات (Variables)</h1>
+    <p class="chapter-subtitle">فهم الذاكرة والمتغيرات — أساس كل برنامج</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 25 دقيقة</span></div>
+  </div>
+
+  <h2>ما هي الذاكرة (RAM)؟</h2>
+  <p>ذاكرة الوصول العشوائي (RAM) هي المكان الذي يخزن فيه الحاسوب البيانات أثناء تشغيل البرنامج. تخيلها كخزانة ضخمة بها ملايين الأدراج الصغيرة، كل درج له عنوان فريد ويمكنه تخزين قيمة واحدة.</p>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background: var(--info-bg); color: var(--info);">🤔</div>
+      <span class="card-title">تشبيه</span>
+    </div>
+    <p>المتغير يشبه صندوقاً مُسمّى في مخزن. كل صندوق له اسم (مثل <code>age</code>)، ونوع (يحدد حجم الصندوق)، وقيمة مخزنة بداخله (مثل <code>25</code>). يمكنك تغيير القيمة في أي وقت، لكن الاسم والنوع يبقيان كما هما.</p>
+  </div>
+
+  <h2>إنشاء المتغيرات</h2>
+  <p>لإنشاء متغير في C++، تحتاج شيئين: <strong>النوع</strong> و<strong>الاسم</strong>.</p>
+
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int age;           // إعلان: إنشاء متغير بدون قيمة
+int score = 100;   // إعلان + تهيئة: إنشاء وإعطاء قيمة أولية
+age = 25;          // إسناد: إعطاء قيمة لمتغير موجود
+age = 30;          // تحديث: تغيير القيمة المخزنة
+    </div>
+  </div>
+
+  <h2>تمثيل الذاكرة</h2>
+  <div class="memory-vis">
+    <div class="memory-vis-title">🧠 تصوّر الذاكرة</div>
+    <div class="memory-grid">
+      <div class="memory-cell highlight">
+        <div class="memory-address">0x7ffc01</div>
+        <div class="memory-name">age</div>
+        <div class="memory-value">25</div>
+        <div class="memory-type">int</div>
+      </div>
+      <div class="memory-cell highlight-success">
+        <div class="memory-address">0x7ffc05</div>
+        <div class="memory-name">score</div>
+        <div class="memory-value">100</div>
+        <div class="memory-type">int</div>
+      </div>
+      <div class="memory-cell">
+        <div class="memory-address">0x7ffc09</div>
+        <div class="memory-name">—</div>
+        <div class="memory-value">???</div>
+        <div class="memory-type">فارغ</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>قواعد تسمية المتغيرات</h2>
+  <ul>
+    <li>✅ يمكن أن يحتوي على: حروف إنجليزية، أرقام، الشرطة السفلية <code>_</code></li>
+    <li>✅ يجب أن يبدأ بحرف أو شرطة سفلية (لا يبدأ برقم)</li>
+    <li>❌ لا يمكن أن يكون كلمة محجوزة مثل <code>int</code>, <code>return</code>, <code>if</code></li>
+    <li>❌ لا يمكن أن يحتوي على مسافات</li>
+    <li>⚠️ C++ حساسة لحالة الحروف: <code>age</code> ≠ <code>Age</code> ≠ <code>AGE</code></li>
+  </ul>
+
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>الاسم</th><th>صحيح؟</th><th>السبب</th></tr></thead>
+      <tbody>
+        <tr><td><code>myAge</code></td><td>✅</td><td>اسم صحيح ومقروء</td></tr>
+        <tr><td><code>_count</code></td><td>✅</td><td>يبدأ بشرطة سفلية</td></tr>
+        <tr><td><code>student_name</code></td><td>✅</td><td>يستخدم snake_case</td></tr>
+        <tr><td><code>2ndPlace</code></td><td>❌</td><td>يبدأ برقم</td></tr>
+        <tr><td><code>my age</code></td><td>❌</td><td>يحتوي على مسافة</td></tr>
+        <tr><td><code>int</code></td><td>❌</td><td>كلمة محجوزة</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>الثوابت (Constants)</h2>
+  <p>أحياناً تريد تخزين قيمة لا تتغير أبداً، مثل قيمة π أو عدد أيام الأسبوع. نستخدم الكلمة <code>const</code>:</p>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+const double PI = 3.14159;
+const int DAYS_IN_WEEK = 7;
+// PI = 3.14;  // ❌ خطأ! لا يمكن تغيير قيمة ثابت
+    </div>
+  </div>
+
+  <div class="quiz-container" data-correct="d">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">أيّ من أسماء المتغيرات التالية غير صحيح؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span><code>playerScore</code></span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span><code>_total</code></span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span><code>count1</code></span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span><code>3colors</code></span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch3"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 3: الإدخال cin</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch5"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 5: أنواع البيانات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 5: أنواع البيانات                      -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch5">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الخامس</div>
+    <h1 class="chapter-title">أنواع البيانات (Data Types)</h1>
+    <p class="chapter-subtitle">تعرّف على الأنواع المختلفة للبيانات التي يمكن تخزينها في C++</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 25 دقيقة</span></div>
+  </div>
+
+  <h2>لماذا نحتاج أنواع بيانات مختلفة؟</h2>
+  <p>تخيل أنك تملك مخزناً وتحتاج صناديق بأحجام مختلفة: صندوق صغير للمجوهرات، صندوق متوسط للكتب، وصندوق كبير للأثاث. استخدام الحجم المناسب يوفر المساحة ويحافظ على التنظيم. أنواع البيانات في C++ تعمل بنفس المبدأ — كل نوع يحدد حجم المساحة المحجوزة في الذاكرة ونوع البيانات المسموح بتخزينها.</p>
+
+  <h2>الأنواع الأساسية</h2>
+
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>النوع</th><th>الحجم</th><th>النطاق</th><th>الاستخدام</th><th>مثال</th></tr></thead>
+      <tbody>
+        <tr><td><code>int</code></td><td>4 بايت</td><td>−2 مليار إلى +2 مليار</td><td>الأرقام الصحيحة</td><td><code>int x = 42;</code></td></tr>
+        <tr><td><code>short</code></td><td>2 بايت</td><td>−32,768 إلى 32,767</td><td>أرقام صحيحة صغيرة</td><td><code>short s = 100;</code></td></tr>
+        <tr><td><code>long long</code></td><td>8 بايت</td><td>−9.2 × 10¹⁸ إلى +9.2 × 10¹⁸</td><td>أرقام ضخمة جداً</td><td><code>long long big = 999999999999;</code></td></tr>
+        <tr><td><code>float</code></td><td>4 بايت</td><td>±3.4 × 10³⁸ (دقة 7 أرقام)</td><td>أرقام عشرية</td><td><code>float f = 3.14f;</code></td></tr>
+        <tr><td><code>double</code></td><td>8 بايت</td><td>±1.7 × 10³⁰⁸ (دقة 15 رقم)</td><td>أرقام عشرية بدقة عالية</td><td><code>double d = 3.14159;</code></td></tr>
+        <tr><td><code>char</code></td><td>1 بايت</td><td>حرف واحد (ASCII)</td><td>تخزين حرف</td><td><code>char c = 'A';</code></td></tr>
+        <tr><td><code>bool</code></td><td>1 بايت</td><td><code>true</code> أو <code>false</code></td><td>القيم المنطقية</td><td><code>bool done = true;</code></td></tr>
+        <tr><td><code>string</code></td><td>متغير</td><td>أي نص</td><td>تخزين نصوص</td><td><code>string s = "Hello";</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>المعامل sizeof()</h2>
+  <p>يمكنك معرفة حجم أي نوع بيانات في الذاكرة باستخدام <code>sizeof()</code>:</p>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+cout &lt;&lt; "int: " &lt;&lt; sizeof(int) &lt;&lt; " bytes" &lt;&lt; endl;
+cout &lt;&lt; "double: " &lt;&lt; sizeof(double) &lt;&lt; " bytes" &lt;&lt; endl;
+cout &lt;&lt; "char: " &lt;&lt; sizeof(char) &lt;&lt; " bytes" &lt;&lt; endl;
+cout &lt;&lt; "bool: " &lt;&lt; sizeof(bool) &lt;&lt; " bytes" &lt;&lt; endl;
+    </div>
+  </div>
+
+  <h2>تحويل الأنواع</h2>
+  <h3>التحويل الضمني (Implicit)</h3>
+  <p>يحدث تلقائياً عندما تُسند قيمة من نوع أصغر إلى نوع أكبر:</p>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int x = 10;
+double y = x;   // تحويل ضمني: 10 → 10.0 ✅ آمن
+
+double pi = 3.14;
+int z = pi;      // تحويل ضمني: 3.14 → 3 ⚠️ فقدان بيانات!
+    </div>
+  </div>
+
+  <h3>التحويل الصريح (Explicit Casting)</h3>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+double result = 7.0 / 2.0;         // 3.5
+int integer_result = (int)(7.0 / 2.0);  // 3 — تحويل صريح
+int a = 7, b = 2;
+double exact = (double)a / b;       // 3.5 — حوّلنا a إلى double قبل القسمة
+    </div>
+  </div>
+
+  <div class="quiz-container" data-correct="b">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">ما هو حجم <code>int</code> في الذاكرة عادةً؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>1 بايت</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>4 بايت</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>8 بايت</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>16 بايت</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch4"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 4: المتغيرات</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch6"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 6: المعاملات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 6: المعاملات                          -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch6">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل السادس</div>
+    <h1 class="chapter-title">المعاملات (Operators)</h1>
+    <p class="chapter-subtitle">تعلم كيف تجري العمليات الحسابية والمنطقية وعمليات المقارنة</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 30 دقيقة</span></div>
+  </div>
+
+  <h2>المعاملات الحسابية</h2>
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>المعامل</th><th>العملية</th><th>مثال</th><th>النتيجة</th></tr></thead>
+      <tbody>
+        <tr><td><code>+</code></td><td>الجمع</td><td><code>10 + 3</code></td><td>13</td></tr>
+        <tr><td><code>-</code></td><td>الطرح</td><td><code>10 - 3</code></td><td>7</td></tr>
+        <tr><td><code>*</code></td><td>الضرب</td><td><code>10 * 3</code></td><td>30</td></tr>
+        <tr><td><code>/</code></td><td>القسمة</td><td><code>10 / 3</code></td><td>3 (قسمة صحيحة!)</td></tr>
+        <tr><td><code>%</code></td><td>باقي القسمة (Modulus)</td><td><code>10 % 3</code></td><td>1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="alert alert-warning">
+    <span class="alert-icon">⚠️</span>
+    <div class="alert-content">
+      <strong>انتبه!</strong>
+      عند قسمة عدد صحيح على عدد صحيح، النتيجة تكون عدداً صحيحاً (يتم حذف الجزء العشري). <code>10 / 3 = 3</code> وليس 3.33! للحصول على نتيجة عشرية، اجعل أحد الأعداد <code>double</code>: <code>10.0 / 3 = 3.33333</code>
+    </div>
+  </div>
+
+  <h2>معاملات الزيادة والنقصان</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int x = 5;
+x++;    // x = 6 (زيادة بمقدار 1)
+x--;    // x = 5 (نقصان بمقدار 1)
+++x;    // x = 6 (زيادة مسبقة)
+--x;    // x = 5 (نقصان مسبق)
+    </div>
+  </div>
+
+  <h2>معاملات الإسناد المركبة</h2>
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>المعامل</th><th>المعنى</th><th>مثال</th><th>يُكافئ</th></tr></thead>
+      <tbody>
+        <tr><td><code>+=</code></td><td>أضف إلى</td><td><code>x += 5</code></td><td><code>x = x + 5</code></td></tr>
+        <tr><td><code>-=</code></td><td>اطرح من</td><td><code>x -= 3</code></td><td><code>x = x - 3</code></td></tr>
+        <tr><td><code>*=</code></td><td>اضرب في</td><td><code>x *= 2</code></td><td><code>x = x * 2</code></td></tr>
+        <tr><td><code>/=</code></td><td>اقسم على</td><td><code>x /= 4</code></td><td><code>x = x / 4</code></td></tr>
+        <tr><td><code>%=</code></td><td>باقي القسمة</td><td><code>x %= 3</code></td><td><code>x = x % 3</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>معاملات المقارنة</h2>
+  <p>تُستخدم لمقارنة قيمتين وتُرجع <code>true</code> أو <code>false</code>:</p>
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>المعامل</th><th>المعنى</th><th>مثال</th><th>النتيجة</th></tr></thead>
+      <tbody>
+        <tr><td><code>==</code></td><td>يساوي</td><td><code>5 == 5</code></td><td>true</td></tr>
+        <tr><td><code>!=</code></td><td>لا يساوي</td><td><code>5 != 3</code></td><td>true</td></tr>
+        <tr><td><code>&gt;</code></td><td>أكبر من</td><td><code>5 &gt; 3</code></td><td>true</td></tr>
+        <tr><td><code>&lt;</code></td><td>أصغر من</td><td><code>5 &lt; 3</code></td><td>false</td></tr>
+        <tr><td><code>&gt;=</code></td><td>أكبر من أو يساوي</td><td><code>5 &gt;= 5</code></td><td>true</td></tr>
+        <tr><td><code>&lt;=</code></td><td>أصغر من أو يساوي</td><td><code>3 &lt;= 5</code></td><td>true</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>المعاملات المنطقية</h2>
+  <div class="data-table">
+    <table class="data-table">
+      <thead><tr><th>المعامل</th><th>المعنى</th><th>الشرح</th><th>مثال</th></tr></thead>
+      <tbody>
+        <tr><td><code>&&</code></td><td>AND (و)</td><td>صحيح إذا كان الشرطان صحيحين معاً</td><td><code>(x &gt; 0 && x &lt; 100)</code></td></tr>
+        <tr><td><code>||</code></td><td>OR (أو)</td><td>صحيح إذا كان أحد الشرطين صحيحاً على الأقل</td><td><code>(x == 0 || x == 1)</code></td></tr>
+        <tr><td><code>!</code></td><td>NOT (ليس)</td><td>يعكس القيمة المنطقية</td><td><code>!(x &gt; 5)</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>أولوية المعاملات</h2>
+  <p>مثل الرياضيات، الضرب والقسمة ينفذان قبل الجمع والطرح. يمكنك استخدام الأقواس <code>()</code> لتغيير الترتيب:</p>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int result1 = 2 + 3 * 4;       // 14 (الضرب أولاً)
+int result2 = (2 + 3) * 4;     // 20 (الأقواس أولاً)
+    </div>
+  </div>
+
+  <div class="quiz-container" data-correct="c">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">ما هي نتيجة <code>17 % 5</code>؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>3.4</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>3</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>2</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>5</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch5"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 5: أنواع البيانات</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch7"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 7: اتخاذ القرارات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 7: اتخاذ القرارات                     -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch7">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل السابع</div>
+    <h1 class="chapter-title">اتخاذ القرارات (if / else)</h1>
+    <p class="chapter-subtitle">اجعل برنامجك ذكياً — يتخذ قرارات مختلفة حسب الظروف</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 30 دقيقة</span></div>
+  </div>
+
+  <h2>لماذا نحتاج اتخاذ القرارات؟</h2>
+  <p>في الحياة اليومية، نتخذ قرارات باستمرار: "إذا كان الجو بارداً، سأرتدي معطفاً. وإلا، سأرتدي ملابس خفيفة." البرامج أيضاً تحتاج اتخاذ قرارات مشابهة!</p>
+
+  <h2>جملة if</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int age = 18;
+
+if (age >= 18) {
+    cout &lt;&lt; "أنت بالغ ✅" &lt;&lt; endl;
+}
+    </div>
+  </div>
+
+  <h2>جملة if ... else</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int grade = 75;
+
+if (grade >= 50) {
+    cout &lt;&lt; "ناجح! 🎉" &lt;&lt; endl;
+} else {
+    cout &lt;&lt; "راسب 😞" &lt;&lt; endl;
+}
+    </div>
+  </div>
+
+  <h2>جملة if ... else if ... else</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int grade = 85;
+
+if (grade >= 90) {
+    cout &lt;&lt; "ممتاز (A)" &lt;&lt; endl;
+} else if (grade >= 80) {
+    cout &lt;&lt; "جيد جداً (B)" &lt;&lt; endl;
+} else if (grade >= 70) {
+    cout &lt;&lt; "جيد (C)" &lt;&lt; endl;
+} else if (grade >= 60) {
+    cout &lt;&lt; "مقبول (D)" &lt;&lt; endl;
+} else {
+    cout &lt;&lt; "راسب (F)" &lt;&lt; endl;
+}
+    </div>
+  </div>
+
+  <h2>مخطط التدفق (Flowchart)</h2>
+  <div class="flowchart">
+    <div class="flow-node flow-start">البداية: إدخال الدرجة</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-node flow-process">هل الدرجة ≥ 50؟</div>
+    <div class="flow-arrow"></div>
+    <div style="display:flex; gap:40px; align-items:flex-start;">
+      <div style="text-align:center;">
+        <div class="flow-label">نعم ✅</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node flow-process" style="background: var(--success-bg); border-color: var(--success);">اطبع: "ناجح"</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="flow-label">لا ❌</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node flow-process" style="background: var(--error-bg); border-color: var(--error);">اطبع: "راسب"</div>
+      </div>
+    </div>
+    <div class="flow-arrow"></div>
+    <div class="flow-node flow-end">النهاية</div>
+  </div>
+
+  <h2>جمل if متداخلة</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+int age = 20;
+bool hasLicense = true;
+
+if (age >= 18) {
+    if (hasLicense) {
+        cout &lt;&lt; "يمكنك القيادة! 🚗" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "تحتاج رخصة قيادة أولاً" &lt;&lt; endl;
+    }
+} else {
+    cout &lt;&lt; "أنت صغير على القيادة" &lt;&lt; endl;
+}
+    </div>
+  </div>
+
+  <h2>مثال عملي: نظام تسجيل دخول</h2>
+  <div class="code-block">
+    <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+    <div class="code-body">
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string username, password;
+
+    cout &lt;&lt; "اسم المستخدم: ";
+    cin &gt;&gt; username;
+    cout &lt;&lt; "كلمة المرور: ";
+    cin &gt;&gt; password;
+
+    if (username == "admin" && password == "1234") {
+        cout &lt;&lt; "✅ مرحباً بك يا مدير!" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "❌ اسم مستخدم أو كلمة مرور خاطئة!" &lt;&lt; endl;
+    }
+
+    return 0;
+}
+    </div>
+  </div>
+
+  <div class="quiz-container" data-correct="b">
+    <div class="quiz-header"><span class="quiz-badge">اختبر فهمك</span></div>
+    <div class="quiz-question">ما ناتج الكود: <code>int x = 5; if (x > 10) { cout << "A"; } else if (x > 3) { cout << "B"; } else { cout << "C"; }</code></div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>A</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>B</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>C</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>AB</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق من الإجابة</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch6"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 6: المعاملات</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch8"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 8: مشاريع صغيرة</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 8: مشاريع صغيرة                      -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch8">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الثامن</div>
+    <h1 class="chapter-title">مشاريع صغيرة تطبيقية</h1>
+    <p class="chapter-subtitle">طبّق ما تعلمته من خلال 18 مشروعاً عملياً متدرجاً في الصعوبة</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 60 دقيقة</span></div>
+  </div>
+
+  <h2>المشروع 1: آلة حاسبة بسيطة</h2>
+  <div class="card">
+    <div class="card-header">
+      <div class="card-icon" style="background: var(--primary-glow); color: var(--primary);">🧮</div>
+      <span class="card-title">وصف المشروع</span>
+    </div>
+    <p>برنامج يطلب من المستخدم إدخال رقمين ومعامل حسابي (+, -, *, /) ثم يعرض النتيجة.</p>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الخوارزمية والكود <span class="arrow">▼</span></button>
+    <div class="accordion-content">
+      <div class="accordion-content-inner">
+        <p><strong>الخوارزمية:</strong></p>
+        <ol>
+          <li>اطلب من المستخدم إدخال الرقم الأول</li>
+          <li>اطلب المعامل الحسابي</li>
+          <li>اطلب الرقم الثاني</li>
+          <li>تحقق من المعامل ونفّذ العملية المناسبة</li>
+          <li>اعرض النتيجة</li>
+        </ol>
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double num1, num2;
+    char op;
+
+    cout &lt;&lt; "أدخل الرقم الأول: ";
+    cin &gt;&gt; num1;
+    cout &lt;&lt; "أدخل العملية (+, -, *, /): ";
+    cin &gt;&gt; op;
+    cout &lt;&lt; "أدخل الرقم الثاني: ";
+    cin &gt;&gt; num2;
+
+    if (op == '+') {
+        cout &lt;&lt; "النتيجة: " &lt;&lt; num1 + num2 &lt;&lt; endl;
+    } else if (op == '-') {
+        cout &lt;&lt; "النتيجة: " &lt;&lt; num1 - num2 &lt;&lt; endl;
+    } else if (op == '*') {
+        cout &lt;&lt; "النتيجة: " &lt;&lt; num1 * num2 &lt;&lt; endl;
+    } else if (op == '/') {
+        if (num2 != 0) {
+            cout &lt;&lt; "النتيجة: " &lt;&lt; num1 / num2 &lt;&lt; endl;
+        } else {
+            cout &lt;&lt; "خطأ: القسمة على صفر!" &lt;&lt; endl;
+        }
+    } else {
+        cout &lt;&lt; "عملية غير صالحة!" &lt;&lt; endl;
+    }
+
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>المشروع 2: فحص الزوجي والفردي</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content">
+      <div class="accordion-content-inner">
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int num;
+    cout &lt;&lt; "أدخل رقماً: ";
+    cin &gt;&gt; num;
+
+    if (num % 2 == 0) {
+        cout &lt;&lt; num &lt;&lt; " عدد زوجي ✅" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; num &lt;&lt; " عدد فردي ✅" &lt;&lt; endl;
+    }
+
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>المشروع 3: موجب أم سالب أم صفر</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content">
+      <div class="accordion-content-inner">
+        <div class="code-block">
+          <div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+          <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    double num;
+    cout &lt;&lt; "أدخل رقماً: ";
+    cin &gt;&gt; num;
+
+    if (num > 0) {
+        cout &lt;&lt; "الرقم موجب ➕" &lt;&lt; endl;
+    } else if (num &lt; 0) {
+        cout &lt;&lt; "الرقم سالب ➖" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "الرقم يساوي صفر 0️⃣" &lt;&lt; endl;
+    }
+
+    return 0;
+}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>المشروع 4: الأكبر بين رقمين</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int a, b;
+    cout &lt;&lt; "أدخل الرقم الأول: "; cin &gt;&gt; a;
+    cout &lt;&lt; "أدخل الرقم الثاني: "; cin &gt;&gt; b;
+    if (a > b) cout &lt;&lt; "الأكبر: " &lt;&lt; a &lt;&lt; endl;
+    else if (b > a) cout &lt;&lt; "الأكبر: " &lt;&lt; b &lt;&lt; endl;
+    else cout &lt;&lt; "الرقمان متساويان" &lt;&lt; endl;
+    return 0;
+}
+        </div></div>
+    </div></div>
+  </div>
+
+  <h2>المشروع 5: الأكبر بين ثلاثة أرقام</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int a, b, c;
+    cout &lt;&lt; "أدخل ثلاثة أرقام: ";
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; c;
+    if (a >= b && a >= c) cout &lt;&lt; "الأكبر: " &lt;&lt; a &lt;&lt; endl;
+    else if (b >= a && b >= c) cout &lt;&lt; "الأكبر: " &lt;&lt; b &lt;&lt; endl;
+    else cout &lt;&lt; "الأكبر: " &lt;&lt; c &lt;&lt; endl;
+    return 0;
+}
+        </div></div>
+    </div></div>
+  </div>
+
+  <h2>المشروع 6: حاسبة التقديرات</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double grade;
+    cout &lt;&lt; "أدخل درجتك (0-100): ";
+    cin &gt;&gt; grade;
+
+    if (grade >= 90) cout &lt;&lt; "ممتاز (A) 🌟" &lt;&lt; endl;
+    else if (grade >= 80) cout &lt;&lt; "جيد جداً (B) 😊" &lt;&lt; endl;
+    else if (grade >= 70) cout &lt;&lt; "جيد (C) 👍" &lt;&lt; endl;
+    else if (grade >= 60) cout &lt;&lt; "مقبول (D) 😐" &lt;&lt; endl;
+    else cout &lt;&lt; "راسب (F) 😞" &lt;&lt; endl;
+
+    return 0;
+}
+        </div></div>
+    </div></div>
+  </div>
+
+  <h2>المشروع 7: حاسبة كتلة الجسم (BMI)</h2>
+  <div class="accordion">
+    <button class="accordion-trigger">📋 الكود <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double weight, height;
+    cout &lt;&lt; "أدخل وزنك بالكيلوجرام: "; cin &gt;&gt; weight;
+    cout &lt;&lt; "أدخل طولك بالمتر: "; cin &gt;&gt; height;
+
+    double bmi = weight / (height * height);
+    cout &lt;&lt; "مؤشر كتلة الجسم: " &lt;&lt; bmi &lt;&lt; endl;
+
+    if (bmi &lt; 18.5) cout &lt;&lt; "نحافة" &lt;&lt; endl;
+    else if (bmi &lt; 25) cout &lt;&lt; "وزن طبيعي ✅" &lt;&lt; endl;
+    else if (bmi &lt; 30) cout &lt;&lt; "وزن زائد" &lt;&lt; endl;
+    else cout &lt;&lt; "سمنة" &lt;&lt; endl;
+    return 0;
+}
+        </div></div>
+    </div></div>
+  </div>
+
+  <h2>المشاريع 8-18 (مُلخصة)</h2>
+  <p>كل المشاريع التالية تتبع نفس النمط. اضغط لرؤية الكود:</p>
+
+  <div class="accordion">
+    <button class="accordion-trigger">8️⃣ مساحة المستطيل <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double length, width;
+    cout &lt;&lt; "أدخل الطول: "; cin &gt;&gt; length;
+    cout &lt;&lt; "أدخل العرض: "; cin &gt;&gt; width;
+    cout &lt;&lt; "المساحة = " &lt;&lt; length * width &lt;&lt; endl;
+    cout &lt;&lt; "المحيط = " &lt;&lt; 2 * (length + width) &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">🔵 مساحة الدائرة <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    const double PI = 3.14159;
+    double radius;
+    cout &lt;&lt; "أدخل نصف القطر: "; cin &gt;&gt; radius;
+    cout &lt;&lt; "المساحة = " &lt;&lt; PI * radius * radius &lt;&lt; endl;
+    cout &lt;&lt; "المحيط = " &lt;&lt; 2 * PI * radius &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">💱 محوّل العملات <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double egp;
+    const double USD_RATE = 0.020;
+    const double EUR_RATE = 0.018;
+    cout &lt;&lt; "أدخل المبلغ بالجنيه المصري: "; cin &gt;&gt; egp;
+    cout &lt;&lt; "بالدولار: $" &lt;&lt; egp * USD_RATE &lt;&lt; endl;
+    cout &lt;&lt; "باليورو: €" &lt;&lt; egp * EUR_RATE &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">🌡️ محوّل درجات الحرارة <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double celsius;
+    cout &lt;&lt; "أدخل درجة الحرارة بالسيلسيوس: "; cin &gt;&gt; celsius;
+    double fahrenheit = (celsius * 9.0 / 5.0) + 32;
+    cout &lt;&lt; celsius &lt;&lt; "°C = " &lt;&lt; fahrenheit &lt;&lt; "°F" &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">🔐 نظام تسجيل دخول بسيط <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+int main() {
+    string user, pass;
+    cout &lt;&lt; "اسم المستخدم: "; cin &gt;&gt; user;
+    cout &lt;&lt; "كلمة المرور: "; cin &gt;&gt; pass;
+    if (user == "admin" && pass == "12345") {
+        cout &lt;&lt; "✅ تم تسجيل الدخول بنجاح!" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; "❌ بيانات خاطئة!" &lt;&lt; endl;
+    }
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">🏷️ حاسبة الخصم <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    double price, discount;
+    cout &lt;&lt; "أدخل السعر: "; cin &gt;&gt; price;
+    cout &lt;&lt; "أدخل نسبة الخصم (%): "; cin &gt;&gt; discount;
+    double discountAmount = price * discount / 100;
+    cout &lt;&lt; "مبلغ الخصم: " &lt;&lt; discountAmount &lt;&lt; endl;
+    cout &lt;&lt; "السعر بعد الخصم: " &lt;&lt; price - discountAmount &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">⚡ فاتورة الكهرباء <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int units;
+    cout &lt;&lt; "أدخل عدد الوحدات المستهلكة: "; cin &gt;&gt; units;
+    double bill;
+    if (units &lt;= 100) bill = units * 0.50;
+    else if (units &lt;= 300) bill = 100*0.50 + (units-100)*0.75;
+    else bill = 100*0.50 + 200*0.75 + (units-300)*1.20;
+    cout &lt;&lt; "الفاتورة: " &lt;&lt; bill &lt;&lt; " جنيه" &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">👶 تصنيف العمر <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int age;
+    cout &lt;&lt; "أدخل العمر: "; cin &gt;&gt; age;
+    if (age &lt; 2) cout &lt;&lt; "رضيع 👶" &lt;&lt; endl;
+    else if (age &lt; 13) cout &lt;&lt; "طفل 👦" &lt;&lt; endl;
+    else if (age &lt; 18) cout &lt;&lt; "مراهق 🧑" &lt;&lt; endl;
+    else if (age &lt; 60) cout &lt;&lt; "بالغ 🧔" &lt;&lt; endl;
+    else cout &lt;&lt; "كبير السن 👴" &lt;&lt; endl;
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="accordion">
+    <button class="accordion-trigger">📅 فحص السنة الكبيسة <span class="arrow">▼</span></button>
+    <div class="accordion-content"><div class="accordion-content-inner">
+      <div class="code-block"><div class="code-header"><div class="code-dots"><span></span><span></span><span></span></div><span class="code-lang">C++</span><button class="code-copy">📋 نسخ</button></div>
+        <div class="code-body">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int year;
+    cout &lt;&lt; "أدخل السنة: "; cin &gt;&gt; year;
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+        cout &lt;&lt; year &lt;&lt; " سنة كبيسة ✅" &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; year &lt;&lt; " ليست سنة كبيسة ❌" &lt;&lt; endl;
+    }
+    return 0;
+}
+        </div></div></div></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch7"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 7: اتخاذ القرارات</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch9"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 9: التفكير البرمجي</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 9: التفكير البرمجي                    -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch9">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل التاسع</div>
+    <h1 class="chapter-title">التفكير البرمجي</h1>
+    <p class="chapter-subtitle">تعلم كيف تفكر كمبرمج — حل المشكلات خطوة بخطوة</p>
+    <div class="chapter-meta"><span>📖 وقت القراءة: 20 دقيقة</span></div>
+  </div>
+
+  <h2>خطوات حل المشكلة البرمجية</h2>
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">1. فهم المشكلة</div><div class="timeline-desc">اقرأ المشكلة بعناية. ما المدخلات؟ ما المخرجات المتوقعة؟ ما الحالات الخاصة؟</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">2. التخطيط</div><div class="timeline-desc">فكّر في الخطوات قبل كتابة أي كود. استخدم خوارزمية أو كود زائف (Pseudocode) أو مخطط تدفق.</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">3. كتابة الكود</div><div class="timeline-desc">حوّل خطتك إلى كود C++. اكتب خطوة بخطوة واختبر كل جزء.</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">4. الاختبار</div><div class="timeline-desc">جرّب برنامجك بقيم مختلفة. فكّر في الحالات الطرفية (صفر، أرقام سالبة، قيم كبيرة).</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">5. التصحيح (Debugging)</div><div class="timeline-desc">إذا وجدت خطأ، اقرأ رسالة الخطأ بعناية. تتبع تنفيذ البرنامج سطراً بسطر.</div></div></div>
+  </div>
+
+  <h2>قراءة رسائل الأخطاء</h2>
+  <div class="alert alert-error">
+    <span class="alert-icon">🔴</span>
+    <div class="alert-content">
+      <strong>أخطاء الترجمة (Compile Errors)</strong>
+      <p>أخطاء يكتشفها المترجم قبل تشغيل البرنامج. مثل: نسيان <code>;</code>، خطأ في اسم متغير، أو استخدام دالة غير موجودة. المترجم يخبرك برقم السطر والسبب.</p>
+    </div>
+  </div>
+  <div class="alert alert-warning">
+    <span class="alert-icon">🟡</span>
+    <div class="alert-content">
+      <strong>أخطاء التشغيل (Runtime Errors)</strong>
+      <p>أخطاء تحدث أثناء تشغيل البرنامج. مثل: القسمة على صفر أو الوصول لذاكرة غير متاحة.</p>
+    </div>
+  </div>
+  <div class="alert alert-info">
+    <span class="alert-icon">🔵</span>
+    <div class="alert-content">
+      <strong>أخطاء منطقية (Logic Errors)</strong>
+      <p>البرنامج يعمل بدون أخطاء لكن النتيجة خاطئة! مثل: استخدام <code>+</code> بدلاً من <code>-</code>. هذه أصعب الأخطاء لأن المترجم لا يكتشفها.</p>
+    </div>
+  </div>
+
+  <h2>أخطاء شائعة للمبتدئين</h2>
+  <ol>
+    <li>استخدام <code>=</code> (إسناد) بدلاً من <code>==</code> (مقارنة) في شرط if</li>
+    <li>نسيان <code>{}</code> عند وجود أكثر من سطر داخل if</li>
+    <li>نسيان <code>break;</code> في switch (ستتعلمها لاحقاً)</li>
+    <li>استخدام متغير قبل تهيئته (إعطائه قيمة)</li>
+    <li>عدم التعامل مع القسمة على صفر</li>
+  </ol>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch8"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 8: مشاريع صغيرة</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch10"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 10: تمارين عملية</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 10: تمارين عملية                      -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch10">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل العاشر</div>
+    <h1 class="chapter-title">تمارين عملية</h1>
+    <p class="chapter-subtitle">45 تمريناً متدرجاً لتعزيز فهمك وبناء مهاراتك</p>
+  </div>
+
+  <h2>تمارين للمبتدئين ⭐</h2>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>1. اطبع اسمك 5 مرات</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اكتب برنامجاً يطبع اسمك 5 مرات في 5 أسطر منفصلة.</p>
+    <div class="solution-toggle"><button>👁️ عرض الحل</button><div class="solution-content"><p>استخدم 5 أوامر <code>cout</code> كل واحد ينتهي بـ <code>endl</code>.</p></div></div>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>2. اجمع رقمين</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب من المستخدم إدخال رقمين واطبع مجموعهما.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>3. حوّل الدقائق إلى ساعات</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب عدد الدقائق وحوّلها إلى ساعات ودقائق. مثال: 150 دقيقة = 2 ساعة و 30 دقيقة.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>4. حساب متوسط 3 أرقام</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب 3 أرقام واحسب المتوسط الحسابي.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>5. تبديل قيمتي متغيرين</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب رقمين من المستخدم ثم بدّل قيمتيهما واطبعهما.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>6. حساب مساحة مثلث</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب القاعدة والارتفاع واحسب مساحة المثلث (القاعدة × الارتفاع / 2).</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>7. تحويل السنتيمترات إلى أمتار</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>8. حساب السرعة</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب المسافة (كم) والزمن (ساعة) واحسب السرعة.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>9. طباعة جدول معلوماتك</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطبع جدولاً منسقاً يحتوي اسمك وعمرك وبلدك باستخدام <code>\t</code>.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>10. حساب ثمن مشتريات</span><div class="exercise-difficulty"><span class="star">⭐</span></div></div>
+    <p>اطلب سعر 3 منتجات واحسب المجموع مع ضريبة 14%.</p>
+  </div>
+
+  <h2>تمارين متوسطة ⭐⭐</h2>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>11. فحص العدد الأولي (بسيط)</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب رقماً وتحقق هل يقبل القسمة على 2 أو 3 (طريقة مبسطة).</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>12. حاسبة الراتب</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب عدد ساعات العمل وسعر الساعة. إذا تجاوز 40 ساعة، احسب ساعات إضافية بـ 1.5 ضعف السعر.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>13. تصنيف المثلث</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب 3 أضلاع وحدد نوع المثلث (متساوي الأضلاع، متساوي الساقين، مختلف الأضلاع).</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>14. آلة بيع مشروبات</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اعرض قائمة (1=شاي 5ج, 2=قهوة 8ج, 3=عصير 10ج). اطلب الاختيار والمبلغ المدفوع واحسب الباقي.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>15. حاسبة عمر بالأيام</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب العمر بالسنوات وحوّله إلى أيام وساعات ودقائق وثوانٍ.</p>
+  </div>
+
+  <h2>تمارين للتفكير ⭐⭐⭐</h2>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>16. فك تشفير رقم</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب رقماً مكوناً من 3 خانات واطبع كل خانة منفصلة (الآحاد، العشرات، المئات) باستخدام <code>%</code> و <code>/</code>.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>17. نظام تقييم مطعم</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب تقييمات لـ 3 أشياء (الطعام، الخدمة، النظافة) من 1-5، واحسب المتوسط واعرض تقييماً نصياً.</p>
+  </div>
+
+  <div class="exercise-box">
+    <div class="exercise-header"><span>18. حاسبة القرض البسيط</span><div class="exercise-difficulty"><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span></div></div>
+    <p>اطلب مبلغ القرض ونسبة الفائدة وعدد السنوات. احسب الفائدة البسيطة والمبلغ الإجمالي.</p>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch9"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 9: التفكير البرمجي</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch11"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 11: اختبارات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 11: اختبارات تفاعلية                  -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch11">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الحادي عشر</div>
+    <h1 class="chapter-title">اختبارات تفاعلية شاملة</h1>
+    <p class="chapter-subtitle">اختبر معلوماتك في جميع الفصول السابقة</p>
+  </div>
+
+  <div class="quiz-container" data-correct="c">
+    <div class="quiz-header"><span class="quiz-badge">سؤال 1</span></div>
+    <div class="quiz-question">أيّ من التالي يُعد تعليقاً صحيحاً في C++؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span><code># هذا تعليق</code></span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span><code><!-- تعليق --></code></span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span><code>// هذا تعليق</code></span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span><code>' هذا تعليق</code></span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="quiz-container" data-correct="b">
+    <div class="quiz-header"><span class="quiz-badge">سؤال 2</span></div>
+    <div class="quiz-question">ما ناتج: <code>int x = 10; x += 5; cout << x;</code></div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>10</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>15</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>5</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>خطأ</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="quiz-container" data-correct="a">
+    <div class="quiz-header"><span class="quiz-badge">سؤال 3</span></div>
+    <div class="quiz-question">أيّ نوع بيانات يُخزّن قيمة <code>true</code> أو <code>false</code>؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span><code>bool</code></span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span><code>int</code></span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span><code>char</code></span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span><code>string</code></span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="quiz-container" data-correct="d">
+    <div class="quiz-header"><span class="quiz-badge">سؤال 4</span></div>
+    <div class="quiz-question">ما ناتج: <code>cout << 7 / 2;</code> (كلا الرقمين int)؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>3.5</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span>3.0</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span>4</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>3</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="quiz-container" data-correct="c">
+    <div class="quiz-header"><span class="quiz-badge">سؤال 5</span></div>
+    <div class="quiz-question">ما الفرق بين <code>=</code> و <code>==</code>؟</div>
+    <div class="quiz-options">
+      <div class="quiz-option" data-value="a"><span class="quiz-option-marker">أ</span><span>لا فرق بينهما</span></div>
+      <div class="quiz-option" data-value="b"><span class="quiz-option-marker">ب</span><span><code>=</code> للمقارنة و <code>==</code> للإسناد</span></div>
+      <div class="quiz-option" data-value="c"><span class="quiz-option-marker">ج</span><span><code>=</code> للإسناد و <code>==</code> للمقارنة</span></div>
+      <div class="quiz-option" data-value="d"><span class="quiz-option-marker">د</span><span>كلاهما للمقارنة</span></div>
+    </div>
+    <button class="quiz-submit" disabled>تحقق</button>
+    <div class="quiz-feedback"></div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch10"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 10: تمارين عملية</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch12"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 12: ورقة مرجعية</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 12: ورقة مرجعية                      -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch12">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الثاني عشر</div>
+    <h1 class="chapter-title">الورقة المرجعية (Cheat Sheet)</h1>
+    <p class="chapter-subtitle">ملخص سريع وشامل لكل ما تعلمته — احتفظ بها كمرجع دائم</p>
+  </div>
+
+  <div class="cheat-grid">
+    <div class="cheat-card">
+      <div class="cheat-card-title">📝 الهيكل الأساسي</div>
+      <div class="code-block" style="margin:8px 0;">
+        <div class="code-body" style="padding:12px; font-size:0.82rem;">
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    // الكود هنا
+    return 0;
+}
+        </div>
+      </div>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">🔢 أنواع البيانات</div>
+      <p><code>int</code> — عدد صحيح<br><code>double</code> — عدد عشري<br><code>char</code> — حرف واحد<br><code>bool</code> — true/false<br><code>string</code> — نص</p>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">📤 الإخراج</div>
+      <p><code>cout &lt;&lt; "نص";</code><br><code>cout &lt;&lt; متغير;</code><br><code>cout &lt;&lt; endl;</code><br><code>\n</code> سطر جديد<br><code>\t</code> مسافة Tab</p>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">📥 الإدخال</div>
+      <p><code>cin &gt;&gt; متغير;</code><br><code>getline(cin, نص);</code><br><code>cin.ignore();</code></p>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">➕ المعاملات الحسابية</div>
+      <p><code>+</code> جمع &nbsp; <code>-</code> طرح<br><code>*</code> ضرب &nbsp; <code>/</code> قسمة<br><code>%</code> باقي القسمة<br><code>++</code> زيادة &nbsp; <code>--</code> نقصان</p>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">⚖️ المقارنة والمنطق</div>
+      <p><code>==</code> <code>!=</code> <code>&gt;</code> <code>&lt;</code> <code>&gt;=</code> <code>&lt;=</code><br><code>&&</code> AND &nbsp; <code>||</code> OR &nbsp; <code>!</code> NOT</p>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">🔀 الشروط</div>
+      <div class="code-block" style="margin:8px 0;">
+        <div class="code-body" style="padding:12px; font-size:0.78rem;">
+if (شرط) {
+    // ...
+} else if (شرط2) {
+    // ...
+} else {
+    // ...
+}
+        </div>
+      </div>
+    </div>
+
+    <div class="cheat-card">
+      <div class="cheat-card-title">⚠️ أخطاء شائعة</div>
+      <p>❌ نسيان <code>;</code><br>❌ <code>=</code> بدل <code>==</code><br>❌ <code>Main</code> بدل <code>main</code><br>❌ نسيان <code>#include</code></p>
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch11"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 11: اختبارات</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="ch13"><div><div class="nav-direction">التالي ←</div><div class="nav-title">الفصل 13: المراجعة النهائية</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   الفصل 13: المراجعة النهائية                  -->
+<!-- ============================================================ -->
+<section class="chapter" id="ch13">
+  <div class="chapter-header">
+    <div class="chapter-number">الفصل الثالث عشر</div>
+    <h1 class="chapter-title">المراجعة النهائية وخارطة الطريق</h1>
+    <p class="chapter-subtitle">مراجعة ما تعلمته وما يجب أن تتعلمه بعد ذلك</p>
+  </div>
+
+  <h2>ما تعلمته في هذه الدورة</h2>
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ أساسيات البرمجة</div><div class="timeline-desc">فهمت ما هي البرمجة ولماذا نستخدم C++ وكيف يعمل المترجم</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ الإدخال والإخراج</div><div class="timeline-desc">تعلمت cout و cin و getline والأحرف الخاصة</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ المتغيرات وأنواع البيانات</div><div class="timeline-desc">فهمت الذاكرة والمتغيرات وأنواع البيانات المختلفة</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ المعاملات</div><div class="timeline-desc">تعلمت المعاملات الحسابية والمنطقية ومعاملات المقارنة</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ اتخاذ القرارات</div><div class="timeline-desc">تعلمت if / else if / else والشروط المتداخلة</div></div></div>
+    <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><div class="timeline-title">✅ التطبيق العملي</div><div class="timeline-desc">بنيت 18 مشروعاً تطبيقياً وحللت عشرات التمارين</div></div></div>
+  </div>
+
+  <h2>🗺️ خارطة الطريق — ماذا بعد؟</h2>
+  <p>أنت الآن تمتلك أساساً متيناً! إليك المواضيع التي يجب أن تتعلمها بالترتيب:</p>
+
+  <div class="cheat-grid">
+    <div class="cheat-card" style="border-right: 4px solid var(--primary);">
+      <div class="cheat-card-title">1️⃣ الحلقات التكرارية (Loops)</div>
+      <p><code>for</code> — <code>while</code> — <code>do-while</code>. تنفيذ كود متكرر بدلاً من كتابته يدوياً.</p>
+    </div>
+    <div class="cheat-card" style="border-right: 4px solid var(--primary);">
+      <div class="cheat-card-title">2️⃣ الدوال (Functions)</div>
+      <p>تقسيم البرنامج إلى أجزاء صغيرة قابلة لإعادة الاستخدام. المعاملات والقيم المرجعة.</p>
+    </div>
+    <div class="cheat-card" style="border-right: 4px solid var(--secondary);">
+      <div class="cheat-card-title">3️⃣ المصفوفات (Arrays)</div>
+      <p>تخزين مجموعة من القيم من نفس النوع. الوصول بالفهرس. المصفوفات متعددة الأبعاد.</p>
+    </div>
+    <div class="cheat-card" style="border-right: 4px solid var(--secondary);">
+      <div class="cheat-card-title">4️⃣ النصوص (Strings)</div>
+      <p>معالجة النصوص بعمق: البحث، القطع، المقارنة، التحويل.</p>
+    </div>
+    <div class="cheat-card" style="border-right: 4px solid var(--accent);">
+      <div class="cheat-card-title">5️⃣ المؤشرات (Pointers)</div>
+      <p>فهم عناوين الذاكرة والوصول المباشر. أساس القوة في C++.</p>
+    </div>
+    <div class="cheat-card" style="border-right: 4px solid var(--accent);">
+      <div class="cheat-card-title">6️⃣ البرمجة الكائنية (OOP)</div>
+      <p>الفئات، الكائنات، الوراثة، التعددية. الأسلوب الحديث في البرمجة.</p>
+    </div>
+  </div>
+
+  <div class="alert alert-success">
+    <span class="alert-icon">🎉</span>
+    <div class="alert-content">
+      <strong>تهانينا!</strong>
+      لقد أكملت الدورة بنجاح! أنت الآن تملك أساساً قوياً في C++. استمر في التعلم والتطبيق. كل خبير كان يوماً مبتدئاً! 🚀
+    </div>
+  </div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch12"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 12: ورقة مرجعية</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="glossary"><div><div class="nav-direction">التالي ←</div><div class="nav-title">مسرد المصطلحات</div></div></button>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--                   مسرد المصطلحات                              -->
+<!-- ============================================================ -->
+<section class="chapter" id="glossary">
+  <div class="chapter-header">
+    <div class="chapter-number">ملحق</div>
+    <h1 class="chapter-title">مسرد المصطلحات</h1>
+    <p class="chapter-subtitle">قاموس بأهم المصطلحات البرمجية التي تعلمتها</p>
+  </div>
+
+  <div class="glossary-item"><div class="glossary-term">Algorithm — خوارزمية</div><div class="glossary-def">مجموعة خطوات مرتبة ومحددة لحل مشكلة معينة.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Assignment — إسناد</div><div class="glossary-def">إعطاء قيمة لمتغير باستخدام المعامل <code>=</code>.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Bool — منطقي</div><div class="glossary-def">نوع بيانات يخزن قيمة <code>true</code> أو <code>false</code> فقط.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Compiler — مترجم</div><div class="glossary-def">برنامج يحوّل الكود المصدري إلى كود آلة قابل للتنفيذ.</div></div>
+  <div class="glossary-item"><div class="glossary-term"><code>cin</code> — إدخال</div><div class="glossary-def">كائن الإدخال القياسي لقراءة البيانات من لوحة المفاتيح.</div></div>
+  <div class="glossary-item"><div class="glossary-term"><code>cout</code> — إخراج</div><div class="glossary-def">كائن الإخراج القياسي لعرض البيانات على الشاشة.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Constant — ثابت</div><div class="glossary-def">متغير لا يمكن تغيير قيمته بعد تعيينها. يُعلن عنه بـ <code>const</code>.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Data Type — نوع البيانات</div><div class="glossary-def">يحدد نوع القيمة التي يمكن تخزينها وحجمها في الذاكرة.</div></div>
+  <div class="glossary-item"><div class="glossary-term"><code>endl</code></div><div class="glossary-def">ينقل المؤشر إلى سطر جديد ويُفرّغ المخزن المؤقت.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Function — دالة</div><div class="glossary-def">كتلة من الأوامر لها اسم ويمكن استدعاؤها لتنفيذ مهمة محددة.</div></div>
+  <div class="glossary-item"><div class="glossary-term">IDE — بيئة تطوير متكاملة</div><div class="glossary-def">برنامج يجمع محرر النصوص والمترجم وأدوات التصحيح في مكان واحد.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Initialization — تهيئة</div><div class="glossary-def">إعطاء المتغير قيمة أولية عند إنشائه.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Linker — رابط</div><div class="glossary-def">يربط ملفات الكود المُترجمة والمكتبات لإنشاء ملف تنفيذي واحد.</div></div>
+  <div class="glossary-item"><div class="glossary-term"><code>main()</code></div><div class="glossary-def">الدالة الرئيسية التي يبدأ منها تنفيذ أي برنامج C++.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Namespace — فضاء الأسماء</div><div class="glossary-def">نطاق يحتوي على مجموعة من المعرّفات لتجنب تضارب الأسماء.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Operator — معامل</div><div class="glossary-def">رمز يقوم بعملية على قيمة أو أكثر (حسابية، منطقية، مقارنة).</div></div>
+  <div class="glossary-item"><div class="glossary-term">RAM — ذاكرة الوصول العشوائي</div><div class="glossary-def">الذاكرة المؤقتة التي يستخدمها البرنامج أثناء التشغيل.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Source Code — كود مصدري</div><div class="glossary-def">النص البرمجي الذي يكتبه المبرمج بلغة البرمجة.</div></div>
+  <div class="glossary-item"><div class="glossary-term">Variable — متغير</div><div class="glossary-def">مكان محجوز في الذاكرة له اسم ونوع ويمكن تخزين قيمة فيه وتغييرها.</div></div>
+
+  <div class="chapter-nav">
+    <button class="chapter-nav-btn" data-chapter="ch13"><div><div class="nav-direction">→ السابق</div><div class="nav-title">الفصل 13: المراجعة النهائية</div></div></button>
+    <button class="chapter-nav-btn" data-chapter="intro"><div><div class="nav-direction">🏠 العودة للبداية</div><div class="nav-title">المقدمة</div></div></button>
+  </div>
+</section>
+
+</div><!-- /.content-wrapper -->
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <p>💻 تعلّم أساسيات C++ — دورة تفاعلية شاملة باللغة العربية</p>
+  <p>صُمم بـ ❤️ لكل من يحلم بتعلم البرمجة</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
